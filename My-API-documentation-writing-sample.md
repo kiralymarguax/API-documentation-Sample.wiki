@@ -27,4 +27,9 @@ You can use it to perform the following processes
 5. Make Refunds
 
 ## Balance 
-You can use the balance request to find out the amount on your credit card limit
+You can use the balance request to find out the amount available on your credit card limit
+
+`GET `Operation is possible only for this request!
+
+`{{baseUrl}}/v1/balance_transactions/:id`
+
