@@ -26,3 +26,5 @@ You can use it to perform the following processes
 4. Create files  
 5. Make Refunds
 
+## Balance 
+You can use the balance request to find out the amount on your credit card limit
