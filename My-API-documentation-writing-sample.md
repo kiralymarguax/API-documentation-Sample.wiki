@@ -2,9 +2,9 @@ This is the Technical Writing Portfolio
 
 # Sample Stripe API Documentation
 ## Introduction
- -> What is Stripe; What is this API all about; ... Finance Management of Online Stores...
+ > What is Stripe; What is this API all about; ... Finance Management of Online Stores...
 ## How to connect to the Stripe API
-... To connect to the Stripe API you need to use the https://api.stripe.com base URL.
+ >  To connect to the Stripe API you need to use the https://api.stripe.com base URL.
 You also need to register your account on stripe.com, to be able to get full access.
 ## How to Authenticate to the stripe API
 Use the search engine provided on the stripe website, type in the API key
@@ -32,4 +32,37 @@ You can use the balance request to find out the amount available on your credit 
 `GET `Operation is possible only for this request!
 
 `{{baseUrl}}/v1/balance_transactions/:id`
+
+Responses will return under the code 
+
+ Response code: `200 OK`
+
+ Example {
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
+### Parameters:
+ Parameter 1  when to use 
+> The parameter is Query
+> It is optional
+ 
 
